@@ -4,23 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Farhad Ali – Wedding Invitation</title>
-<meta name="description" content="Barat 19 Dec 2026 at 6:00 pm · Dawat-e-Waleema 20 Dec 2026 at 8:00 pm · Urooj Marriage Hall, Muzaffargarh. You are warmly invited.">
+<meta name="description" content="Dawat-e-Waleema 20 Dec 2026 at 8:00 pm · Fatima Marriage Hall, Muzaffargarh. You are warmly invited.">
 <meta name="theme-color" content="#7a0f25">
 <!-- ===== Open Graph (WhatsApp / Facebook previews) =====
      After uploading to GitHub Pages, replace https://YOUR-USERNAME.github.io/YOUR-REPO/ with your real page address (3 places below). -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Farhad Ali Wedding">
 <meta property="og:title" content="💍 Farhad Ali – Wedding Invitation">
-<meta property="og:description" content="Barat 19 Dec 2026, 6:00 pm · Waleema 20 Dec 2026, 8:00 pm · Urooj Marriage Hall, Muzaffargarh. Tap to open your invitation.">
+<meta property="og:description" content="Dawat-e-Waleema 20 Dec 2026, 8:00 pm · Fatima Marriage Hall, Muzaffargarh. Tap to open your invitation.">
 <meta property="og:url" content="https://YOUR-USERNAME.github.io/YOUR-REPO/">
-<meta property="og:image" content="https://farhadali87493003482-expert.github.io/Wedding-Invitation/og-image.jpg">
+<meta property="og:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO/og-image.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="A sealed maroon wedding envelope decorated with roses and jasmine flowers">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="💍 Farhad Ali – Wedding Invitation">
-<meta name="twitter:description" content="Barat 19 Dec 2026 · Waleema 20 Dec 2026 · Urooj Marriage Hall, Muzaffargarh.">
+<meta name="twitter:description" content="Dawat-e-Waleema 20 Dec 2026 · Fatima Marriage Hall, Muzaffargarh.">
 <meta name="twitter:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO/og-image.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💍%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -80,7 +80,6 @@ body.lock{overflow:hidden;height:100vh}
 .cd small{font-size:.8rem;color:var(--gold2)}
 .bot{display:grid;gap:16px;align-items:center}
 .venue{display:inline-flex;gap:10px;align-items:center;justify-content:center;text-decoration:none;color:#fff3d6;background:linear-gradient(180deg,var(--maroon2),var(--maroon));border:2px solid var(--gold);border-radius:16px;padding:10px 20px;font-family:var(--serif);font-style:italic;font-weight:700;font-size:clamp(1.05rem,3.6vw,1.45rem);line-height:1.3;transition:transform .2s}
-.venue:hover{transform:scale(1.03)}
 .venue small{display:block;font-size:.8em;font-weight:500;color:var(--gold2)}
 .tel{font-family:var(--serif);font-weight:700;font-size:1.6rem;color:var(--maroon);text-decoration:none;display:inline-block}
 .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px}
@@ -115,7 +114,7 @@ body.lock{overflow:hidden;height:100vh}
   .bot{grid-template-columns:1.3fr 1fr}
   .c{width:230px;height:230px}
 }
-@media (max-width:899px){.couple{order:1}.evs{order:2}.box{order:3}}
+@media (min-width:640px) and (max-width:899px){.cols{grid-template-columns:1fr 1fr 1.05fr;gap:14px}.box p{font-size:.85rem}.ev b{font-size:1.15rem}.ev .pill{font-size:1.05rem;padding:3px 16px}}
 @media (max-width:600px){
   .wrap{padding:14px 12px 30px}
   .card{padding:22px 14px;border-radius:14px}
@@ -131,6 +130,23 @@ body.lock{overflow:hidden;height:100vh}
   .venue{width:100%}
   .seal .ar{font-size:2.2rem}
   .seal p{font-size:1.05rem}
+}
+@media (max-width:639px){
+  .card{padding:22px 10px}
+  .cols{grid-template-columns:1fr 1fr;grid-template-areas:"g c" "g e";gap:10px;align-items:start}
+  .box{grid-area:g;align-self:stretch;display:flex;flex-direction:column;justify-content:space-around;padding:24px 5px 10px}
+  .box p{font-size:.72rem;margin:3px 0;line-height:1.25}
+  .box .pill{font-size:.9rem;padding:3px 14px;top:-15px}
+  .couple{grid-area:c;width:100%}
+  .evs{grid-area:e}
+  .ev{padding:20px 4px 9px;margin-bottom:18px}
+  .ev .pill{font-size:.85rem;padding:3px 12px;top:-15px}
+  .ev i{font-size:1.3rem}.ev b{font-size:1rem}.ev span{font-size:.85rem}
+  .cd{gap:4px}.cd div{padding:4px 1px}.cd b{font-size:1rem}.cd small{font-size:.58rem}
+  .bot{grid-template-columns:1.25fr 1fr;gap:8px}
+  .venue{padding:8px 8px;gap:6px;font-size:.9rem;border-radius:12px}.venue small{font-size:.72em}
+  .fin{font-size:1.05rem}.fin b{font-size:.88rem}
+  .tel{font-size:1.05rem}.btns{gap:6px}.btns a{padding:7px 12px;font-size:.85rem}
 }
 @media (max-width:360px){.name{font-size:2.3rem}.pill{font-size:.95rem;padding:6px 12px}.cd b{font-size:1.25rem}}
 @media (prefers-reduced-motion:reduce){
@@ -194,7 +210,7 @@ body.lock{overflow:hidden;height:100vh}
     <header class="rv" style="--i:0">
       <p class="t">In the name of Allah, the most Merciful, the most Beneficent</p>
       <p class="bism" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-      <p class="t">Allah Ta’ala ke fazl o karam se hamare ghar khushi ka mauqa aya hai.<br>Request the pleasure of your company at the Barat &amp; Dawat-e-Waleema of their beloved Son</p>
+      <p class="t">Allah Ta’ala ke fazl o karam se hamare ghar khushi ka mauqa aya hai.<br>Request the pleasure of your company at the Dawat-e-Waleema of their beloved Son</p>
     </header>
 
     <div class="rv" style="--i:1"><span class="pill">Mr &amp; Mrs Shoukat Hussain</span></div>
@@ -220,19 +236,19 @@ body.lock{overflow:hidden;height:100vh}
       </div>
 
       <div class="rv evs" style="--i:5">
-        <div class="ev"><span class="pill">Barat</span><i>🐎</i><b>19 Dec · Saturday</b><span>Evening 6:00 pm</span></div>
         <div class="ev"><span class="pill">Dawat-e-Waleema</span><i>🍽️</i><b>20 Dec · Sunday</b><span>Night 8:00 pm</span></div>
-        <div class="cd" id="cd" role="timer" aria-label="Countdown to Barat">
+        <div class="cd" id="cd" role="timer" aria-label="Countdown to Waleema">
           <div><b id="d">0</b><small>days</small></div><div><b id="h">0</b><small>hours</small></div><div><b id="m">0</b><small>min</small></div><div><b id="s">0</b><small>sec</small></div>
         </div>
       </div>
     </div>
 
     <div class="bot rv" style="--i:6">
-      <a class="venue" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Urooj+Marriage+Hall+Multan+Road+Muzaffargarh">
+      <!-- Map link: when ready, change this div to <a href="YOUR-MAP-LINK" target="_blank" rel="noopener"> ... </a> -->
+      <div class="venue">
         <span aria-hidden="true">📍</span>
         <span>Fatima Marriage Hall<small>Opposite Boys Degree College, Multan Road, Muzaffargarh</small></span>
-      </a>
+      </div>
       <div>
         <a class="tel" href="tel:03029074759">0302-9074759</a>
         <div class="btns"><a class="f" href="tel:03029074759">Call</a><a href="https://wa.me/923029074759" target="_blank" rel="noopener">WhatsApp</a></div>
@@ -290,7 +306,7 @@ body.lock{overflow:hidden;height:100vh}
 
   var st=document.getElementById("stars");
   for(var i=0;i<36;i++){var e=document.createElement("i");e.style.left=Math.random()*100+"%";e.style.top=Math.random()*100+"%";e.style.animationDelay=Math.random()*4+"s";st.appendChild(e);}
-  var target=new Date(2026,11,19,18,0,0),cd=document.getElementById("cd");
+  var target=new Date(2026,11,20,20,0,0),cd=document.getElementById("cd");
   function tick(){
     var s=Math.floor((target-new Date())/1000);
     if(s<=0){cd.style.display="none";return;}
